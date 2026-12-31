@@ -1,8 +1,4 @@
 {
-  "enabledPlugins": {
-    "ralph-skills@ralph-marketplace": true,
-    "superpowers@claude-plugins-official": true
-  },
   "env": {
     "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
   },
@@ -14,14 +10,14 @@
           {
             "type": "command",
             "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/run-eslint.sh",
-            "async": true,
-            "timeout": 10000
+            "timeout": 10000,
+            "async": true
           },
           {
             "type": "command",
             "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/run-tscheck.sh",
-            "async": true,
-            "timeout": 10000
+            "timeout": 10000,
+            "async": true
           }
         ]
       }
@@ -36,5 +32,8 @@
         ]
       }
     ]
+  },
+  "enabledPlugins": {
+    "ralph-skills@ralph-marketplace": true
   }
 }
